@@ -1,0 +1,3 @@
+@echo off
+echo Iniciando o projeto web...
+start index.html
